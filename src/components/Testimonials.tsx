@@ -42,9 +42,9 @@ function StarRating({ count }: { count: number }) {
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 md:py-32 bg-[#080808]" aria-labelledby="testimonials-heading">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
+    <section id="testimonials" className="py-16 md:py-28 bg-[#080808]" aria-labelledby="testimonials-heading">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="text-center mb-10 md:mb-16">
           <p className="text-[#D4A853] text-xs tracking-[0.3em] uppercase mb-4">Client Reviews</p>
           <h2
             id="testimonials-heading"
@@ -55,11 +55,11 @@ export function Testimonials() {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-4 md:gap-6">
           {REVIEWS.map(review => (
             <article
               key={review.name}
-              className="group bg-[#111111] border border-white/[0.06] rounded-2xl p-8 hover:border-[#D4A853]/20 transition-colors duration-300"
+              className="group bg-[#111111] border border-white/[0.06] rounded-2xl p-6 md:p-8 hover:border-[#D4A853]/20 transition-colors duration-300"
               aria-label={`Review by ${review.name}`}
             >
               {/* Quote mark */}

@@ -57,11 +57,11 @@ function BlueprintArt() {
 
 export function About() {
   return (
-    <section id="about" className="py-24 md:py-32 bg-[#0c0c0c]" aria-labelledby="about-heading">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid md:grid-cols-2 gap-16 items-center">
+    <section id="about" className="py-16 md:py-28 bg-[#0c0c0c]" aria-labelledby="about-heading">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
           {/* Blueprint visual */}
-          <div>
+          <div className="max-w-xs mx-auto w-full md:max-w-none">
             <BlueprintArt />
           </div>
 

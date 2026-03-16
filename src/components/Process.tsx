@@ -48,9 +48,9 @@ const STEPS = [
 
 export function Process() {
   return (
-    <section id="process" className="py-24 md:py-32 bg-[#0c0c0c]" aria-labelledby="process-heading">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
+    <section id="process" className="py-16 md:py-28 bg-[#0c0c0c]" aria-labelledby="process-heading">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="text-center mb-10 md:mb-16">
           <p className="text-[#D4A853] text-xs tracking-[0.3em] uppercase mb-4">How We Work</p>
           <h2
             id="process-heading"
@@ -66,7 +66,7 @@ export function Process() {
           {/* Connector line */}
           <div className="hidden md:block absolute top-12 left-[calc(12.5%+1rem)] right-[calc(12.5%+1rem)] h-px bg-gradient-to-r from-transparent via-[#D4A853]/20 to-transparent" aria-hidden="true" />
 
-          <ol className="grid md:grid-cols-4 gap-8 md:gap-4" role="list">
+          <ol className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4" role="list">
             {STEPS.map((step, i) => (
               <li key={step.number} className="relative flex flex-col items-center text-center">
                 {/* Step circle */}

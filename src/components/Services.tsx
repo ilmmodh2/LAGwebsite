@@ -46,10 +46,10 @@ const SERVICES = [
 
 export function Services() {
   return (
-    <section id="services" className="py-24 md:py-32 bg-[#080808]" aria-labelledby="services-heading">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="services" className="py-16 md:py-28 bg-[#080808]" aria-labelledby="services-heading">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 md:mb-16">
           <p className="text-[#D4A853] text-xs tracking-[0.3em] uppercase mb-4">What We Do</p>
           <h2
             id="services-heading"
@@ -65,7 +65,7 @@ export function Services() {
           {SERVICES.map(service => (
             <div
               key={service.title}
-              className="group relative bg-[#111111] border border-white/[0.06] rounded-2xl p-8 md:p-10 hover:border-[#D4A853]/20 transition-all duration-300 overflow-hidden"
+              className="group relative bg-[#111111] border border-white/[0.06] rounded-2xl p-6 md:p-10 hover:border-[#D4A853]/20 transition-all duration-300 overflow-hidden"
             >
               {/* Gold corner accent */}
               <div className="absolute top-0 right-0 w-32 h-32 opacity-0 group-hover:opacity-100 transition-opacity duration-500"

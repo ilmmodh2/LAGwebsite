@@ -70,15 +70,15 @@ export function Contact() {
 
   const inputClass = (key: keyof typeof form) =>
     [
-      "w-full px-4 py-3 rounded-lg bg-white/[0.04] border text-white text-sm placeholder:text-white/25",
+      "w-full px-4 py-3 min-h-[44px] rounded-lg bg-white/[0.04] border text-white text-sm placeholder:text-white/25",
       "focus:outline-none focus:ring-2 focus:ring-[#D4A853]/60 transition-colors",
       errors[key] ? "border-red-500/60" : "border-white/[0.08] hover:border-white/15",
     ].join(" ");
 
   return (
-    <section id="contact" className="py-24 md:py-32 bg-[#0c0c0c]" aria-labelledby="contact-heading">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
+    <section id="contact" className="py-16 md:py-28 bg-[#0c0c0c]" aria-labelledby="contact-heading">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="text-center mb-10 md:mb-16">
           <p className="text-[#D4A853] text-xs tracking-[0.3em] uppercase mb-4">Start Your Project</p>
           <h2
             id="contact-heading"
@@ -89,9 +89,9 @@ export function Contact() {
           </h2>
         </div>
 
-        <div className="grid lg:grid-cols-[1fr_380px] gap-12">
+        <div className="grid lg:grid-cols-[1fr_380px] gap-6 md:gap-12">
           {/* Form */}
-          <div className="bg-[#111111] border border-white/[0.06] rounded-2xl p-8 md:p-10">
+          <div className="bg-[#111111] border border-white/[0.06] rounded-2xl p-6 md:p-10">
             {status === "sent" ? (
               <div className="flex flex-col items-center justify-center py-16 gap-4 text-center">
                 <div className="w-16 h-16 rounded-full bg-[#D4A853]/15 border border-[#D4A853]/30 flex items-center justify-center mb-2">

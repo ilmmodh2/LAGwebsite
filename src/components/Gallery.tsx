@@ -48,9 +48,9 @@ const CameraIcon = () => (
 
 export function Gallery() {
   return (
-    <section id="gallery" className="py-24 md:py-32 bg-[#080808]" aria-labelledby="gallery-heading">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
+    <section id="gallery" className="py-16 md:py-28 bg-[#080808]" aria-labelledby="gallery-heading">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="text-center mb-10 md:mb-16">
           <p className="text-[#D4A853] text-xs tracking-[0.3em] uppercase mb-4">Our Work</p>
           <h2
             id="gallery-heading"
@@ -65,15 +65,15 @@ export function Gallery() {
         </div>
 
         {/* Asymmetric grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 auto-rows-[220px] md:auto-rows-[260px] gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 auto-rows-[180px] sm:auto-rows-[220px] md:auto-rows-[260px] gap-3 md:gap-4">
           {PHOTOS.map((photo, i) => {
             const isFeature = i === 0 || i === 4;
             return (
               <div
                 key={photo.id}
                 className={[
-                  "relative rounded-2xl overflow-hidden border border-white/[0.06] group",
-                  isFeature ? "md:col-span-2 md:row-span-2" : "",
+                  "relative rounded-xl md:rounded-2xl overflow-hidden border border-white/[0.06] group",
+                  isFeature ? "sm:col-span-2 md:col-span-2 md:row-span-2" : "",
                 ].join(" ")}
                 role="img"
                 aria-label={photo.label}

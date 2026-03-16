@@ -136,7 +136,7 @@ export function Hero() {
       id="home"
       ref={heroRef}
       className="relative flex items-center justify-center overflow-hidden"
-      style={{ minHeight: "100dvh" }}
+      style={{ minHeight: "100dvh", paddingTop: "80px", paddingBottom: "80px" }}
       aria-label="Hero — LAG Construction"
     >
       {/* Background */}
@@ -168,9 +168,9 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
+      <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-6 text-center w-full">
         <p
-          className="text-[#D4A853] text-sm tracking-[0.3em] uppercase mb-6 font-medium opacity-0 animate-[fadeUp_0.6s_ease_0.1s_both]"
+          className="text-[#D4A853] text-xs sm:text-sm tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-5 font-medium opacity-0 animate-[fadeUp_0.6s_ease_0.1s_both]"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
           New Construction &amp; Remodeling
@@ -180,7 +180,7 @@ export function Hero() {
           className="hero-headline mb-4"
           style={{
             fontFamily: "'Barlow Condensed', 'Impact', sans-serif",
-            fontSize: "clamp(3.5rem, 10vw, 9rem)",
+            fontSize: "clamp(2.6rem, 11vw, 9rem)",
             fontWeight: 900,
             lineHeight: 0.95,
             letterSpacing: "-0.01em",
@@ -207,8 +207,8 @@ export function Hero() {
 
         {/* GooeyText morphing subtitle */}
         <div
-          className="mt-6 mb-8 opacity-0 animate-[fadeUp_0.6s_ease_1.8s_both]"
-          style={{ height: "60px", position: "relative" }}
+          className="mt-4 mb-6 opacity-0 animate-[fadeUp_0.6s_ease_1.8s_both]"
+          style={{ height: "48px", position: "relative" }}
           aria-label="Building Excellence, Your Vision, Quality, Your Future, Craftsmanship"
         >
           <GooeyText
@@ -225,17 +225,17 @@ export function Hero() {
         </div>
 
         <p
-          className="text-white/60 text-base md:text-lg max-w-xl mx-auto mb-10 leading-relaxed opacity-0 animate-[fadeUp_0.6s_ease_2.0s_both]"
+          className="text-white/60 text-sm md:text-lg max-w-xl mx-auto mb-8 leading-relaxed opacity-0 animate-[fadeUp_0.6s_ease_2.0s_both]"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
           Premium residential and commercial construction in the greater metro area.
           Built to last — delivered on time.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center opacity-0 animate-[fadeUp_0.6s_ease_2.2s_both]">
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center opacity-0 animate-[fadeUp_0.6s_ease_2.2s_both]">
           <a
             href="#contact"
-            className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#D4A853] text-[#080808] font-bold text-sm tracking-widest uppercase rounded hover:bg-[#e0b96a] active:scale-95 transition-all cursor-pointer"
+            className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#D4A853] text-[#080808] font-bold text-sm tracking-widest uppercase rounded hover:bg-[#e0b96a] active:scale-95 transition-all cursor-pointer"
           >
             Get Free Quote
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -244,17 +244,17 @@ export function Hero() {
           </a>
           <a
             href="#services"
-            className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold text-sm tracking-widest uppercase rounded hover:border-[#D4A853]/40 hover:text-[#D4A853] active:scale-95 transition-all cursor-pointer"
+            className="inline-flex items-center justify-center gap-2 px-7 py-4 border border-white/20 text-white font-semibold text-sm tracking-widest uppercase rounded hover:border-[#D4A853]/40 hover:text-[#D4A853] active:scale-95 transition-all cursor-pointer"
           >
             Our Services
           </a>
         </div>
+      </div>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-0 animate-[fadeUp_0.6s_ease_2.8s_both]">
-          <span className="text-white/30 text-xs tracking-widest uppercase">Scroll</span>
-          <div className="w-px h-12 bg-gradient-to-b from-[#D4A853]/40 to-transparent" />
-        </div>
+      {/* Scroll indicator — positioned relative to section, outside content div */}
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-0 animate-[fadeUp_0.6s_ease_2.8s_both] hidden sm:flex">
+        <span className="text-white/30 text-xs tracking-widest uppercase">Scroll</span>
+        <div className="w-px h-10 bg-gradient-to-b from-[#D4A853]/40 to-transparent" />
       </div>
     </section>
   );

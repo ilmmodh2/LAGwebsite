@@ -33,9 +33,9 @@ function useCountUp(target: number, duration = 1800, start = false) {
 function StatItem({ stat, inView }: { stat: typeof STATS[0]; inView: boolean }) {
   const count = useCountUp(stat.value, 1800, inView);
   return (
-    <div className="text-center px-6 py-8">
+    <div className="text-center px-4 py-6 md:py-8">
       <div
-        className="text-5xl md:text-6xl font-black text-[#D4A853] mb-2 tabular-nums"
+        className="text-4xl md:text-6xl font-black text-[#D4A853] mb-1.5 tabular-nums"
         style={{ fontFamily: "'Barlow Condensed', sans-serif" }}
         aria-label={`${stat.value}${stat.suffix} ${stat.label}`}
       >
